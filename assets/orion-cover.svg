@@ -1,0 +1,71 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="420" viewBox="0 0 1200 420" role="img" aria-labelledby="title desc">
+<title id="title">KAIDEN ORION</title><desc id="desc">Тёмное звёздное небо, медные орбиты и созвездие.</desc>
+<defs>
+ <linearGradient id="bg"><stop stop-color="#0b1019"/><stop offset="1" stop-color="#191621"/></linearGradient>
+ <radialGradient id="halo"><stop stop-color="#fa9a4c" stop-opacity=".29"/><stop offset="1" stop-color="#fa9a4c" stop-opacity="0"/></radialGradient>
+ <linearGradient id="ring" x2="1" y2="1" gradientUnits="objectBoundingBox"><stop stop-color="#ffce96"/><stop offset="1" stop-color="#ab522b" stop-opacity=".30"/></linearGradient>
+</defs>
+<rect width="1200" height="420" rx="26" fill="url(#bg)"/>
+<rect x="14" y="14" width="1172" height="392" rx="18" fill="none" stroke="#ad805a" stroke-opacity=".27"/>
+<ellipse cx="876" cy="210" rx="286" ry="192" fill="url(#halo)"/>
+<g fill="#e1e9fa"><circle cx="66" cy="37" r="2" opacity="0.34" />
+<circle cx="203" cy="68" r="1" opacity="0.66" />
+<circle cx="340" cy="161" r="1" opacity="0.42" />
+<circle cx="477" cy="316" r="1" opacity="0.25" />
+<circle cx="614" cy="139" r="1" opacity="0.5" />
+<circle cx="751" cy="24" r="1" opacity="0.34" />
+<circle cx="888" cy="365" r="1" opacity="0.66" />
+<circle cx="1025" cy="374" r="1" opacity="0.42" />
+<circle cx="1162" cy="51" r="2" opacity="0.25" />
+<circle cx="119" cy="184" r="1" opacity="0.5" />
+<circle cx="256" cy="379" r="1" opacity="0.34" />
+<circle cx="393" cy="242" r="1" opacity="0.66" />
+<circle cx="530" cy="167" r="1" opacity="0.42" />
+<circle cx="667" cy="154" r="1" opacity="0.25" />
+<circle cx="804" cy="203" r="1" opacity="0.5" />
+<circle cx="941" cy="314" r="1" opacity="0.34" />
+<circle cx="1078" cy="93" r="2" opacity="0.66" />
+<circle cx="35" cy="328" r="1" opacity="0.42" />
+<circle cx="172" cy="231" r="1" opacity="0.25" />
+<circle cx="309" cy="196" r="1" opacity="0.5" />
+<circle cx="446" cy="223" r="1" opacity="0.34" />
+<circle cx="583" cy="312" r="1" opacity="0.66" />
+<circle cx="720" cy="69" r="1" opacity="0.42" />
+<circle cx="857" cy="282" r="1" opacity="0.25" />
+<circle cx="994" cy="163" r="2" opacity="0.5" />
+<circle cx="1131" cy="106" r="1" opacity="0.34" />
+<circle cx="88" cy="111" r="1" opacity="0.66" />
+<circle cx="225" cy="178" r="1" opacity="0.42" />
+<circle cx="362" cy="307" r="1" opacity="0.25" />
+<circle cx="499" cy="104" r="1" opacity="0.5" />
+<circle cx="636" cy="357" r="1" opacity="0.34" />
+<circle cx="773" cy="278" r="1" opacity="0.66" />
+<circle cx="910" cy="261" r="2" opacity="0.42" />
+<circle cx="1047" cy="306" r="1" opacity="0.25" />
+<circle cx="1184" cy="19" r="1" opacity="0.5" />
+<circle cx="141" cy="188" r="1" opacity="0.34" />
+<circle cx="278" cy="25" r="1" opacity="0.66" />
+<circle cx="415" cy="318" r="1" opacity="0.42" />
+<circle cx="552" cy="279" r="1" opacity="0.25" />
+<circle cx="689" cy="302" r="1" opacity="0.5" />
+<circle cx="826" cy="387" r="2" opacity="0.34" />
+<circle cx="963" cy="140" r="1" opacity="0.66" />
+<circle cx="1100" cy="349" r="1" opacity="0.42" />
+<circle cx="57" cy="226" r="1" opacity="0.25" />
+<circle cx="194" cy="165" r="1" opacity="0.5" />
+<circle cx="331" cy="166" r="1" opacity="0.34" />
+<circle cx="468" cy="229" r="1" opacity="0.66" />
+<circle cx="605" cy="354" r="1" opacity="0.42" /></g>
+<g fill="none" stroke="url(#ring)" stroke-width="1.25" transform="rotate(-24 878 211)">
+ <ellipse cx="878" cy="211" rx="228" ry="58"/><ellipse cx="878" cy="211" rx="203" ry="94"/>
+ <ellipse cx="878" cy="211" rx="172" ry="134" opacity=".56"/>
+</g>
+<path d="M673 227L758 122L869 202L960 138L1087 234M869 202L919 294L1042 322" fill="none" stroke="#ebaa70" stroke-width="1.35" opacity=".62"/>
+<g fill="#ffcc93"><circle cx="673" cy="227" r="3"/><circle cx="758" cy="122" r="4"/><circle cx="960" cy="138" r="4"/><circle cx="1087" cy="234" r="3"/><circle cx="919" cy="294" r="4"/><circle cx="1042" cy="322" r="3"/></g>
+<path d="M869 172L875 196L899 202L875 208L869 232L863 208L839 202L863 196Z" fill="#ffe1b9"/>
+<g font-family="system-ui, sans-serif">
+ <text x="84" y="138" fill="#ffc48c" font-size="21" font-weight="600" letter-spacing="9">KAIDEN</text>
+ <text x="79" y="241" fill="#fff5e8" font-size="108" font-weight="700" letter-spacing="8">ORION</text>
+ <path d="M84 272h66" stroke="#e29a62" stroke-width="2"/>
+ <text x="84" y="313" fill="#d2c7c0" font-size="25">Место для планов и дел</text>
+</g></svg>
