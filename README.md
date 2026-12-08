@@ -12,7 +12,7 @@
 
 | Платформа | Скачать | Проверить файл |
 | :--- | :--- | :--- |
-| **Windows x64** · 0.2.12 RC2 | [Установщик EXE](https://github.com/KeinReno/ORION-Releases/releases/download/v0.2.12-windows-rc.2/ORION-Rust_0.2.12_x64-setup.exe) | [Выпуск и SHA-256](https://github.com/KeinReno/ORION-Releases/releases/tag/v0.2.12-windows-rc.2) |
+| **Windows x64** · 0.2.13 RC3 | [Установщик EXE](https://github.com/KeinReno/ORION-Releases/releases/download/v0.2.13-windows-rc.3/ORION-Rust_0.2.13_x64-setup.exe) | [Выпуск и SHA-256](https://github.com/KeinReno/ORION-Releases/releases/tag/v0.2.13-windows-rc.3) |
 | **Android 7.0+** · 0.1.30 RC2 | [Приложение APK](https://github.com/KeinReno/ORION-Releases/releases/download/v0.1.30-android-rc.2/KAIDEN-Orion-0.1.30-android.apk) | [Выпуск и SHA-256](https://github.com/KeinReno/ORION-Releases/releases/tag/v0.1.30-android-rc.2) |
 
 - **Windows:** у установщика пока нет подписи издателя Authenticode, поэтому SmartScreen может показать предупреждение. Скачивайте установщик отсюда и сверяйте SHA-256 со страницы выпуска.
@@ -30,12 +30,12 @@
 
 ## Модули и плагины
 
-На Windows официальный каталог находится в **Настройки → Расширения**. Сейчас можно попробовать два пакета:
+На Windows официальный каталог находится в **Настройки → Расширения**. В Windows 0.2.13 RC3 шесть базовых модулей уже в установщике: Задачи, Заметки, Календарь, Документы, База знаний и Проекты. Они доступны без интернета при первом запуске и могут быть восстановлены из каталога. Ещё два пакета доступны отдельно:
 
 - **Старт пространства**: чек-лист настройки пространства.
 - **Счётчик записей календаря**: дополнение к включённому Календарю.
 
-На Android Marketplace пока нет. Набор возможностей телефона отличается от Windows.
+Остальные штатные модули пока не распространяются через Marketplace. На Android отдельного каталога нет.
 
 ## Что пока проверяем
 
