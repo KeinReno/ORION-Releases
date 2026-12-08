@@ -8,14 +8,14 @@
 
 ## Скачать Orion
 
-**Открытое тестирование.** Android уже доступен. Публичный Windows-установщик временно снят для пересборки.
+**Открытое тестирование.** Предрелизы для Windows и Android доступны без входа в GitHub.
 
 | Платформа | Скачать | Подробности |
 | :--- | :--- | :--- |
-| **Windows x64** | Готовится новая сборка | [Все выпуски](https://github.com/KeinReno/ORION-Releases/releases) |
+| **Windows x64** · 0.2.12 | **[Полный установщик .exe](https://github.com/KeinReno/ORION-Releases/releases/download/v0.2.12-windows-rc.2/ORION-Rust_0.2.12_x64-setup.exe)** | [Страница выпуска и SHA-256](https://github.com/KeinReno/ORION-Releases/releases/tag/v0.2.12-windows-rc.2) |
 | **Android 7.0+** · 0.1.29 | **[Приложение .apk](https://github.com/KeinReno/ORION-Releases/releases/download/v0.1.29-android-rc.1/KAIDEN-Orion-0.1.29-android.apk)** | [Страница выпуска и SHA-256](https://github.com/KeinReno/ORION-Releases/releases/tag/v0.1.29-android-rc.1) |
 
-На Android предрелиз установится рядом со старой альфой под именем **Orion Stable**: не удаляйте старое приложение, пока не проверите перенос записей.
+У установщика Windows пока нет подписи издателя Authenticode, поэтому SmartScreen может показать предупреждение. На Android предрелиз установится рядом со старой альфой под именем **Orion Stable**: не удаляйте старое приложение, пока не проверите перенос записей.
 
 ## Что попробовать
 
