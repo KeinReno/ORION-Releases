@@ -1,0 +1,38 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1040" height="360" viewBox="0 0 1040 360" role="img" aria-labelledby="title desc">
+  <title id="title">Orion на компьютере и телефоне</title>
+  <desc id="desc">На Windows: проекты, материалы и цели. На Android: дела дня, чек-листы и заметки. Схема назначения платформ, а не скриншот или обещание синхронизации.</desc>
+  <defs>
+    <linearGradient id="frame" x2="1" y2="1"><stop stop-color="#131a27"/><stop offset="1" stop-color="#1b1721"/></linearGradient>
+    <radialGradient id="light"><stop stop-color="#fa9a4c" stop-opacity=".21"/><stop offset="1" stop-color="#fa9a4c" stop-opacity="0"/></radialGradient>
+    <linearGradient id="copper" x2="1" y2="1"><stop stop-color="#ffcf9f"/><stop offset="1" stop-color="#b97044"/></linearGradient>
+  </defs>
+  <rect x="1" y="1" width="1038" height="358" rx="24" fill="url(#frame)" stroke="#4a3b46"/>
+  <ellipse cx="517" cy="149" rx="257" ry="161" fill="url(#light)"/>
+  <ellipse cx="520" cy="183" rx="238" ry="97" fill="none" stroke="#f4a77d" stroke-opacity=".22" transform="rotate(-13 520 183)"/>
+  <ellipse cx="520" cy="183" rx="282" ry="117" fill="none" stroke="#f4a77d" stroke-opacity=".10" transform="rotate(13 520 183)"/>
+  <g fill="#eeb387"><circle cx="142" cy="103" r="2"/><circle cx="924" cy="89" r="2"/><circle cx="118" cy="252" r="1.5"/><circle cx="494" cy="282" r="2"/><circle cx="873" cy="260" r="1.5"/></g>
+  <g fill="#b5acb6"><circle cx="78" cy="155" r="1.5"/><circle cx="258" cy="67" r="1.5"/><circle cx="662" cy="44" r="2"/><circle cx="901" cy="296" r="2"/></g>
+  <path d="M512 183h16m-8-8v16" stroke="#f4bf9e" stroke-width="2.5" stroke-linecap="round"/>
+  <g font-family="system-ui, -apple-system, Segoe UI, sans-serif">
+    <text x="520" y="62" text-anchor="middle" fill="#f3e7dd" font-size="29" font-weight="680" letter-spacing="3">ДВА ПРИЛОЖЕНИЯ ORION</text>
+    <g transform="translate(79 123)">
+      <rect width="374" height="153" rx="17" fill="#1b202c" stroke="#6b4d50"/>
+      <g transform="translate(22 23)" stroke="url(#copper)" stroke-width="2.25" fill="none" stroke-linecap="round">
+        <rect x="0" y="0" width="39" height="26" rx="4"/><path d="m19.5 26v9m-10 0h20"/>
+      </g>
+      <text x="76" y="44" fill="#f8ebdf" font-size="27" font-weight="650">Windows</text>
+      <text x="23" y="94" fill="#f7be95" font-size="22" font-weight="650">Проекты и цели</text>
+      <text x="23" y="125" fill="#e1d7dd" font-size="18">Задачи, материалы, Атлас целей</text>
+    </g>
+    <g transform="translate(587 123)">
+      <rect width="374" height="153" rx="17" fill="#1b202c" stroke="#6b4d50"/>
+      <g transform="translate(25 17)" stroke="url(#copper)" stroke-width="2.25" fill="none" stroke-linecap="round">
+        <rect x="0" y="0" width="24" height="41" rx="5"/><path d="m9 34h6"/>
+      </g>
+      <text x="76" y="44" fill="#f8ebdf" font-size="27" font-weight="650">Android</text>
+      <text x="23" y="94" fill="#f7be95" font-size="22" font-weight="650">Дела на сегодня</text>
+      <text x="23" y="125" fill="#e1d7dd" font-size="18">Чек-листы, календарь, заметки</text>
+    </g>
+    <text x="520" y="325" text-anchor="middle" fill="#c6bdc7" font-size="17">Доступные возможности различаются по платформам</text>
+  </g>
+</svg>
