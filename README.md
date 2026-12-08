@@ -8,14 +8,14 @@
 
 ## Скачать
 
-Сейчас доступны **публичные предрелизы**. Для скачивания аккаунт GitHub не нужен.
+**Публичный предрелиз Android** можно скачать без аккаунта GitHub.
 
 | Платформа | Скачать | Проверить файл |
 | :--- | :--- | :--- |
-| **Windows x64** · 0.2.13 RC3 | [Установщик EXE](https://github.com/KeinReno/ORION-Releases/releases/download/v0.2.13-windows-rc.3/ORION-Rust_0.2.13_x64-setup.exe) | [Выпуск и SHA-256](https://github.com/KeinReno/ORION-Releases/releases/tag/v0.2.13-windows-rc.3) |
+| **Windows x64** · 0.2.13 RC3 | Временно недоступен: проверяем установщик | — |
 | **Android 7.0+** · 0.1.30 RC2 | [Приложение APK](https://github.com/KeinReno/ORION-Releases/releases/download/v0.1.30-android-rc.2/KAIDEN-Orion-0.1.30-android.apk) | [Выпуск и SHA-256](https://github.com/KeinReno/ORION-Releases/releases/tag/v0.1.30-android-rc.2) |
 
-- **Windows:** у установщика пока нет подписи издателя Authenticode, поэтому SmartScreen может показать предупреждение. Скачивайте установщик отсюда и сверяйте SHA-256 со страницы выпуска.
+- **Windows:** если вы уже скачали 0.2.13 RC3, не запускайте установщик до завершения проверки.
 - **Android:** перед ручным обновлением сделайте резервную копию. Старую альфа-версию пока не удаляйте: она устанавливается отдельно. Обновление поверх Android 0.1.29 RC1 на физическом телефоне ещё не подтверждено.
 
 ## С чего начать
